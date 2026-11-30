@@ -1,10 +1,11 @@
 ---
-summary: RSP unavailable from Monday (Nov 30th) ~11am Pacific / 2pm Eastern for PPDB release (going offline SOON) 
+summary: RSP offline for Prompt Product Preview Catalaog release 
 env:
   - idfprod
 enabled: true
-category: notice
+category: outage
 ---
 
-All Rubin Science Platform services will be offline while we prepare the platform for the Prompt Product Database release.
-This work is expected to take 3-4 hours. 
+All Rubin Science Platform services are offline while we prepare the platform for the Prompt Product Database release.
+
+
