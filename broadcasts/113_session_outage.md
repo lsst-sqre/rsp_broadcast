@@ -1,5 +1,5 @@
 ---
-summary: RSP unavailable from Monday (Nov 30th) 11am Pacific / 2pm Eastern for PPDB release 
+summary: RSP unavailable from Monday (Nov 30th) ~11am Pacific / 2pm Eastern for PPDB release (going offline SOON) 
 env:
   - idfprod
 enabled: true
