@@ -1,9 +1,8 @@
 ---
-summary: "[Early DP2](https://community.lsst.org/t/early-data-preview-2-is-now-available/12346) now live 🎉"
+summary: "[PPDB Preview](https://www.rubin.community/t/2026-11-30-ppdb-preview-now-live/13022) now live 🎉"
 env:
   - idfprod
-enabled: false
+enabled: true
 category: info
 ---
 
-That and many other RSP news [here](https://community.lsst.org/t/2026-07-27-rsp-data-lsst-cloud-early-dp2-new-file-format-and-more/12345)
