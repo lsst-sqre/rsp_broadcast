@@ -2,7 +2,7 @@
 summary: RSP offline for Prompt Product Preview Catalog release 
 env:
   - idfprod
-enabled: true
+enabled: false
 category: outage
 ---
 
