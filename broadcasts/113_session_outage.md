@@ -1,13 +1,10 @@
 ---
-summary: Notebook service outage during Patch Thursday for disk migration
+summary: RSP unavailable from Monday (Nov 30th) 11am Pacific / 2pm Eastern for PPDB release 
 env:
   - idfprod
-enabled: false
+enabled: true
 category: notice
 ---
 
-During today's [Patch Thursday](https://rsp.lsst.io/guides/life/patch-thursday.html) maintenance period, user home spaces will be unavailable while we perform a migration to a new volume type. 
-
-Services that access a user's home space (notebook, WebDAV) will be unavailable during this time.
-
-Sorry for the disruption! 
+All Rubin Science Platform services will be offline while we prepare the platform for the Prompt Product Database release.
+This work is expected to take 3-4 hours. 
