@@ -1,5 +1,5 @@
 ---
-summary: RSP offline for Prompt Product Preview Catalaog release 
+summary: RSP offline for Prompt Product Preview Catalog release 
 env:
   - idfprod
 enabled: true
