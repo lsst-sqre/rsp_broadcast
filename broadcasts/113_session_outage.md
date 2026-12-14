@@ -2,7 +2,7 @@
 summary: RSP offline for Data Preview 2 (DP2) release
 env:
   - idfprod
-enabled: true
+enabled: false
 category: outage
 ---
 
