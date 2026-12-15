@@ -1,8 +1,7 @@
 ---
-summary: "[PPDB Preview](https://www.rubin.community/t/2026-11-30-ppdb-preview-now-live/13022) now live 🎉"
+summary: "[Data Preview 2 (DP2)](https://www.rubin.community/t/2026-12-15-rsp-data-lsst-cloud-dp2-now-live/13139) now live 🎉"
 env:
   - idfprod
-enabled: false
+enabled: true
 category: info
 ---
-
