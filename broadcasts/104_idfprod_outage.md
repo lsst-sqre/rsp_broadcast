@@ -1,12 +1,13 @@
 ---
-summary: Problem with catalog queries - expand for more
-env:
+summary: PPDB outage during this Patch
   - idfint
   - idfprod
 category: outage
-enabled: false
+enabled: true
 ---
 
-Due to infrastructure issues being investigated, catalog queries are currently experiencing a high failure rate. 
+We're going to take an unusual actual outage during Patch for some PPDB surgery. 
+During this time PPDB queries will fail. 
+As always please wait until the close of the Patch window to report problems. 
 
-We apologize for the disruption in service and hope to resolve the issue quickly. 
+Many apologies for the lack of ample notice. 
