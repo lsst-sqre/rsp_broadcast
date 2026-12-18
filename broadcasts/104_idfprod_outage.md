@@ -3,7 +3,7 @@ summary: PPDB outage during this Patch
 env:
   - idfprod
 category: outage
-enabled: true
+enabled: false
 ---
 
 We're going to take an unusual actual outage during Patch for some PPDB surgery. 
